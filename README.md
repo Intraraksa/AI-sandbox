@@ -174,20 +174,3 @@ make clean           # Remove all data (destructive!)
 | **Total** | **~40 files** | **~6,700+ lines** |
 
 ---
-
-## 🎯 Inspired By
-
-**Thomson Reuters Open Arena** — An enterprise AI platform enabling 19,000+ employees to experiment with LLMs, build workflows, and drive AI adoption across legal, tax, and compliance domains.
-
-This project demonstrates the same architectural patterns:
-- Multi-model LLM routing (model-agnostic design)
-- RAG over domain-specific documents with citations
-- Visual workflow builder (LangGraph execution model)
-- Usage analytics and governance tracking
-- JWT authentication for multi-user support
-
----
-
-## 📜 License
-
-MIT — Built for portfolio demonstration purposes.
