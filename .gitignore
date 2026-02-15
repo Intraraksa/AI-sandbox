@@ -36,3 +36,8 @@ Thumbs.db
 .pytest_cache/
 htmlcov/
 .coverage
+
+# frontend
+node_modules/
+dist/
+app-front/
